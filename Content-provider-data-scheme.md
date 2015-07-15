@@ -1,6 +1,8 @@
 I'll need to carry out the following operations (bold are a priority):
 * **Create category (category name)**
+  * `/category` 
 * **Created entry (category id/name, date entered, amount)**
+  * 
 * Read entry (given id)
 * **Read entries (given category)**
 * Read entries (given date)
