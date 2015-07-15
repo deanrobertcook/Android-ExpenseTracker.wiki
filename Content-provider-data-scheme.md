@@ -1,8 +1,8 @@
-I'll need to carry out the following operations:
-* Create category (category name)
-* Created entry (category id/name, date entered, amount)
+I'll need to carry out the following operations (bold are a priority):
+* **Create category (category name)**
+* **Created entry (category id/name, date entered, amount)**
 * Read entry (given id)
-* Read entries (given category)
+* **Read entries (given category)**
 * Read entries (given date)
 * Read entries (given cost)
 * Update entry (entry id, date to edit, amount to edit)
